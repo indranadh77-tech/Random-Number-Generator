@@ -1,0 +1,62 @@
+/* Write your CSS here */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Roboto';
+}
+
+.app-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/random-no-generator-bg.png');
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-container {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 16px 0px #bfbfbf;
+  text-align: center;
+  max-width: 450px;
+  width: 90%;
+}
+
+.heading {
+  color: #0b69ff;
+  font-size: 32px;
+  font-weight: bold;
+  margin-top: 0px;
+  margin-bottom: 12px;
+}
+
+.description {
+  color: #333333;
+  font-size: 16px;
+  margin-bottom: 24px;
+}
+
+.generate-btn {
+  background-color: #0b69ff;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  cursor: pointer;
+  outline: none;
+}
+
+.generated-number {
+  color: #0b69ff;
+  font-size: 48px;
+  font-weight: bold;
+  margin-top: 24px;
+  margin-bottom: 0px;
+}
